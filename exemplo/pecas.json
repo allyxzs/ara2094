@@ -1,0 +1,22 @@
+{
+  "garments": [
+    {
+      "name": "Aurora Heat Jacket",
+      "heatingW": 12,
+      "batteryWh": 96,
+      "sensors": 4,
+      "washCycles": 18,
+      "washLimit": 60,
+      "waterResist": true
+    },
+    {
+      "name": "Pulse Training Shirt",
+      "heatingW": 0,
+      "batteryWh": 20,
+      "sensors": 6,
+      "washCycles": 42,
+      "washLimit": 50,
+      "waterResist": false
+    }
+  ]
+}
