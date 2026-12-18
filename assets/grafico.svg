@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 306" font-family="system-ui,sans-serif">
+<rect width="860" height="306" rx="24" fill="#0d0f1e"/>
+<text x="36" y="48" fill="#818cf8" font-size="26" font-weight="700">Smart Clothing Futures Planner — garment scores</text>
+<text x="36" y="104" fill="#f4f4f5" font-size="17">Aurora Heat Jacket</text>
+<rect x="280" y="86" width="480" height="22" rx="11" fill="#ffffff1a"/>
+<rect x="280" y="86" width="393.6" height="22" rx="11" fill="#818cf8"/>
+<text x="772" y="104" fill="#818cf8" font-size="17" font-weight="700">82.0</text>
+<text x="36" y="158" fill="#f4f4f5" font-size="17">Glacier Socks</text>
+<rect x="280" y="140" width="480" height="22" rx="11" fill="#ffffff1a"/>
+<rect x="280" y="140" width="254.4" height="22" rx="11" fill="#818cf8"/>
+<text x="772" y="158" fill="#818cf8" font-size="17" font-weight="700">53.0</text>
+<text x="36" y="212" fill="#f4f4f5" font-size="17">Pulse Training Shirt</text>
+<rect x="280" y="194" width="480" height="22" rx="11" fill="#ffffff1a"/>
+<rect x="280" y="194" width="174.7" height="22" rx="11" fill="#818cf8"/>
+<text x="772" y="212" fill="#818cf8" font-size="17" font-weight="700">36.4</text>
+<text x="36" y="266" fill="#f4f4f5" font-size="17">Metro Commuter Coat</text>
+<rect x="280" y="248" width="480" height="22" rx="11" fill="#ffffff1a"/>
+<rect x="280" y="248" width="157.9" height="22" rx="11" fill="#818cf8"/>
+<text x="772" y="266" fill="#818cf8" font-size="17" font-weight="700">32.9</text>
+</svg>
